@@ -37,4 +37,4 @@ I build web applications and user interfaces with a focus on clean code, usabili
 
 - GitHub: [@ArteemGer](https://github.com/ArteemGer)
 - Telegram: [Kamenb01](https://t.me/kamenb01)
-- linkedin: [Artem Gerasiomov](https://www.linkedin.com/in/artem-gerasiomov-63840642b/)
+- linkedin: [Artem Gerasimov](https://www.linkedin.com/in/artem-gerasimov-63840642b/)
